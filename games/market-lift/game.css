@@ -19,8 +19,8 @@ button{font:inherit;cursor:pointer;touch-action:manipulation;-webkit-user-select
 #start{background:#ffe1a1;color:#243735;border:2px solid #243735;padding:10px 23px;border-radius:9px;font-weight:900}
 .wallet{padding:8px 10px;color:#fff4cc}
 .wallet span{font-size:clamp(11px,3vw,14px)}
-#roster{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding:0 6px 7px}
-.unit{position:relative;isolation:isolate;display:grid;justify-items:center;gap:2px;padding:4px 0 6px;border-radius:8px;border:1px solid #c8d9d4;background:#ecf6ef;color:#152d32;font-size:clamp(11px,3vw,15px);white-space:nowrap}
+#roster{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;padding:0 6px 7px}
+.unit{position:relative;isolation:isolate;display:grid;justify-items:center;gap:2px;padding:4px 0 6px;border-radius:8px;border:1px solid #c8d9d4;background:#ecf6ef;color:#152d32;font-size:clamp(11px,3vw,15px);white-space:normal}
 .unit:disabled{cursor:default;background:#aebfbd}
 .unit canvas{width:min(100%,64px)}
 .unit small{font:inherit;font-weight:750}

@@ -2,13 +2,18 @@
   'use strict';
 
   const $ = id => document.getElementById(id);
-  const {allies,residents,maxMoney,create,deploy,advance}=MarketBattle;
+  const {allies,residents,mayor,boss,maxMoney,create,deploy,advance}=MarketBattle;
   const ctx=$('stage').getContext('2d');
   const ground=343;
   let battle=create();
   let playing=false;
   let frame;
   let clock;
+  const art=new Map([...allies,...residents,mayor,boss].map(spec=>{
+    const image=new Image();
+    image.src='art/'+spec.art+'.webp';
+    return [spec.art,image];
+  }));
 
   function block(c,x,y,w,h,fill,stroke) {
     c.fillStyle=fill;
@@ -23,7 +28,17 @@
     c.fillText(string,x,y);
   }
 
-  function avatar(c,x,y,size,spec,side,step=0,flash=false) {
+  function avatar(c,x,y,size,spec,side,step=0,flash=false,pose=0) {
+    const image=art.get(spec.art);
+    if(image?.naturalWidth){
+      c.save();
+      c.imageSmoothingEnabled=false;
+      c.translate(x,y);
+      c.scale(side,1);
+      c.drawImage(image,pose*160,0,160,120,-size*2/3,-size*114/108,size*160/108,size*120/108);
+      c.restore();
+      return;
+    }
     c.save();
     c.translate(x,y);
     c.scale(size/50,size/50);
@@ -85,6 +100,9 @@
 
   function draw() {
     street();
+    for(const unit of battle.defeated){
+      avatar(ctx,unit.x,ground,unit.spec.size,unit.spec,unit.side,0,false,4);
+    }
     const offsets = new Map();
     for(const unit of battle.units){
       const {spec,x,side,hp}=unit;
@@ -93,7 +111,7 @@
       offsets.set(slot,depth+1);
       const y=ground+depth*4;
       const striking=unit.strike>battle.time;
-      avatar(ctx,x+(striking?side*4:0),y,spec.size,spec,side,battle.time*11+x*.04,unit.hit>battle.time);
+      avatar(ctx,x+(striking?side*4:0),y,spec.size,spec,side,battle.time*11+x*.04,unit.hit>battle.time,striking ? (unit.strike-battle.time>.08?2:3) : Math.floor(battle.time*7)%2);
       const w=spec.size*.52;
       block(ctx,x-w/2,y-spec.size*1.21,w,4,'#273c3f');
       block(ctx,x-w/2,y-spec.size*1.21,w*hp/spec.hp,4,side===1?'#f4a869':'#82d9b4');
@@ -108,7 +126,13 @@
     const portrait=document.createElement('canvas');
     portrait.width=64;portrait.height=54;
     portrait.setAttribute('aria-hidden','true');
-    avatar(portrait.getContext('2d'),32,52,Math.min(48,spec.size*.85),spec,-1);
+    const portraitContext=portrait.getContext('2d');
+    const paint=()=>{
+      portraitContext.clearRect(0,0,64,54);
+      avatar(portraitContext,32,52,Math.min(44,spec.size*.85),spec,-1);
+    };
+    art.get(spec.art).addEventListener('load',paint,{once:true});
+    paint();
     const name=document.createElement('strong');
     name.textContent=spec.name;
     const cost=document.createElement('small');
@@ -168,7 +192,16 @@
     if(!playing)return;
     const dt=Math.min(.05,(now-clock)/1000);
     clock=now;
+    const mayorAppeared=battle.mayorAppeared;
+    const bossAppeared=battle.bossAppeared;
     advance(battle,dt);
+    if(!mayorAppeared && battle.mayorAppeared){
+      $('status').textContent='工務站告急！市長自動出場。';
+      Arcade.sound('win');
+    } else if(!bossAppeared && battle.bossAppeared){
+      $('status').textContent='電梯告急！守方 Boss 大里長出場。';
+      Arcade.sound('hit');
+    }
     draw();
     if(battle.result)finish();
     else {
@@ -193,7 +226,7 @@
 
   $('start').addEventListener('click',start);
   document.addEventListener('keydown',event=>{
-    if(!event.repeat && /^[1-5]$/.test(event.key) && !document.querySelector('dialog[open]'))send(Number(event.key)-1);
+    if(!event.repeat && /^[1-6]$/.test(event.key) && !document.querySelector('dialog[open]'))send(Number(event.key)-1);
   });
   draw();
   hud();
