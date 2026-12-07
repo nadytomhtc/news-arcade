@@ -5,6 +5,8 @@
   const {allies,residents,mayor,boss,maxMoney,create,deploy,advance}=MarketBattle;
   const ctx=$('stage').getContext('2d');
   const ground=343;
+  const spriteScale=3;
+  const streetOffset=190;
   let battle=create();
   let playing=false;
   let frame;
@@ -99,9 +101,12 @@
   }
 
   function draw() {
+    block(ctx,0,0,900,600,'#b8d8cd');
+    ctx.save();
+    ctx.translate(0,streetOffset);
     street();
     for(const unit of battle.defeated){
-      avatar(ctx,unit.x,ground,unit.spec.size,unit.spec,unit.side,0,false,4);
+      avatar(ctx,unit.x,ground,unit.spec.size*spriteScale,unit.spec,unit.side,0,false,4);
     }
     const offsets = new Map();
     for(const unit of battle.units){
@@ -111,12 +116,13 @@
       offsets.set(slot,depth+1);
       const y=ground+depth*4;
       const striking=unit.strike>battle.time;
-      avatar(ctx,x+(striking?side*4:0),y,spec.size,spec,side,battle.time*11+x*.04,unit.hit>battle.time,striking ? (unit.strike-battle.time>.08?2:3) : Math.floor(battle.time*7)%2);
+      avatar(ctx,x+(striking?side*4:0),y,spec.size*spriteScale,spec,side,battle.time*11+x*.04,unit.hit>battle.time,striking ? (unit.strike-battle.time>.08?2:3) : Math.floor(battle.time*7)%2);
       const w=spec.size*.52;
-      block(ctx,x-w/2,y-spec.size*1.21,w,4,'#273c3f');
-      block(ctx,x-w/2,y-spec.size*1.21,w*hp/spec.hp,4,side===1?'#f4a869':'#82d9b4');
-      if(striking)label(ctx,'✦',x+side*spec.size*.38,y-spec.size*.52,16,'#ffe4a5');
+      block(ctx,x-w/2,Math.max(-streetOffset+5,y-spec.size*spriteScale*1.07),w,4,'#273c3f');
+      block(ctx,x-w/2,Math.max(-streetOffset+5,y-spec.size*spriteScale*1.07),w*hp/spec.hp,4,side===1?'#f4a869':'#82d9b4');
+      if(striking)label(ctx,'✦',x+side*spec.size*.38,y-spec.size*spriteScale*.52,16,'#ffe4a5');
     }
+    ctx.restore();
   }
 
   const cards=allies.map((spec,index)=>{
