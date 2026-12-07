@@ -13,9 +13,10 @@
     {name:'市場攤商', mark:'圍', color:'#b56b76', hp:94, power:18, speed:45, range:22, period:.9, size:51},
     {name:'路口志工', mark:'旗', color:'#93a258', hp:59, power:14, speed:68, range:42, period:.75, size:46},
     {name:'推車居民', mark:'輪', color:'#aa875f', hp:145, power:26, speed:39, range:25, period:1.1, size:62},
-    {name:'自治會代表', mark:'牌', color:'#805f87', hp:110, power:31, speed:37, range:51, period:1.15, size:70}
+    {name:'自治會代表', mark:'牌', color:'#805f87', hp:110, power:31, speed:37, range:51, period:1.15, size:70},
+    {name:'里長', mark:'里', color:'#a3404d', hp:174, power:16, speed:32, range:23, period:1, size:120}
   ];
-  const sequence = [0,1,2,0,3,1,4,2,0,3,4];
+  const sequence = [0,1,2,5,0,3,1,4,2,0,3,4];
   const maxMoney = 700;
   const left = 130;
   const right = 770;
