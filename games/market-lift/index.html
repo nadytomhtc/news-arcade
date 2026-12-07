@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>成功市場・電梯攻防｜時事遊樂場</title>
+<meta name="description" content="成功市場電梯爭議改編的單線塔防小遊戲。">
+<link rel="stylesheet" href="../../shared/arcade.css">
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+<main>
+<header><a href="../../">時事遊樂場</a></header>
+<h1>成功市場・電梯攻防</h1>
+<p class="subtitle">部署警察與工程班，守住右側工務站，推進到左側電梯。</p>
+<section class="board" aria-label="電梯攻防">
+  <div class="hud">
+    <div><strong>市場電梯</strong> <output id="lift">650 / 650</output><progress id="lift-bar" value="650" max="650" aria-label="市場電梯耐久"></progress></div>
+    <div><strong>工務站</strong> <output id="base">780 / 780</output><progress id="base-bar" value="780" max="780" aria-label="工務站耐久"></progress></div>
+  </div>
+  <div class="street">
+    <canvas id="stage" width="900" height="410" aria-label="左側市場電梯，右側工務站，居民和工程班沿街道推進"></canvas>
+    <div id="intro"><button id="start">開始攻防</button></div>
+  </div>
+  <div class="wallet"><strong>錢包 <output id="money">160 / 700</output></strong><span>自動增加 · 無時間限制</span></div>
+  <div id="roster" aria-label="部署角色"></div>
+</section>
+<p id="status" role="status">點擊角色卡派人，鍵盤也可按 1–5。</p>
+<footer><a href="../../#games">其他遊戲</a></footer>
+</main>
+<script src="../../shared/arcade.js"></script>
+<script src="battle.js"></script>
+<script src="game.js"></script>
+<script src="../../shared/news.js" data-game="market-lift"></script>
+</body>
+</html>
