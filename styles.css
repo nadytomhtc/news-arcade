@@ -3,3 +3,8 @@
 .dance-art{background:radial-gradient(ellipse at bottom,#586a35,#172339);height:280px;text-align:center}.dance-art img{height:100%;width:100%;object-fit:contain;animation:dance-preview 1s ease-in-out infinite alternate}.dance-bubble{position:absolute;bottom:15px;right:10px;background:#d6fa65;color:#171c2e;font-weight:900;border-radius:10px;padding:10px;font-size:16px}@keyframes dance-preview{from{transform:rotate(-4deg) translateX(-8px)}to{transform:rotate(4deg) translateX(8px)}}@media(prefers-reduced-motion:reduce){.dance-art img{animation:none}}
 /* Third game: keep the complete illustrated character in the lobby feature. */
 .dance-art img[src*="stage-clear"]{object-fit:contain;object-position:center;max-width:100%;height:100%;transform:none;animation:none;border-radius:14px}
+
+/* Paw Gallery: keep the illustrated title and both card faces still and fully visible. */
+.dance-art:has(img[src*='paw-gallery/cover-deluxe']){background:#4d2859}
+.dance-art img[src*='paw-gallery/cover-deluxe']{animation:none;transform:none;object-fit:contain}
+.dance-art:has(img[src*='paw-gallery/cover-deluxe']) .dance-bubble{display:none}
