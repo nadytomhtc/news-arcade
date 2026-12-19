@@ -8,3 +8,5 @@
 .dance-art:has(img[src*='paw-gallery/cover-deluxe']){background:#4d2859}
 .dance-art img[src*='paw-gallery/cover-deluxe']{animation:none;transform:none;object-fit:contain}
 .dance-art:has(img[src*='paw-gallery/cover-deluxe']) .dance-bubble{display:none}
+
+.dance-art:has(img[src*='snow-jump/cover.svg']){background:#103952}.dance-art img[src*='snow-jump/cover.svg']{animation:none;transform:none;object-fit:contain}.dance-art:has(img[src*='snow-jump/cover.svg']) .dance-bubble{display:none}
