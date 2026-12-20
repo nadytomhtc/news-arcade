@@ -10,3 +10,4 @@
 .dance-art:has(img[src*='paw-gallery/cover-deluxe']) .dance-bubble{display:none}
 
 .dance-art:has(img[src*='snow-jump/cover.svg']){background:#103952}.dance-art img[src*='snow-jump/cover.svg']{animation:none;transform:none;object-fit:contain}.dance-art:has(img[src*='snow-jump/cover.svg']) .dance-bubble{display:none}
+.dance-art:has(img[src*='city-marathon/cover.svg']){background:#193657}.dance-art img[src*='city-marathon/cover.svg']{animation:none;transform:none;object-fit:contain}.dance-art:has(img[src*='city-marathon/cover.svg']) .dance-bubble{display:none}
