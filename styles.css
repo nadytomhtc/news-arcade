@@ -14,3 +14,6 @@
 .dance-art:has(img[src*='star-schedule/cover.svg']){background:#252b4e}.dance-art img[src*='star-schedule/cover.svg']{animation:none;transform:none;object-fit:contain}.dance-art:has(img[src*='star-schedule/cover.svg']) .dance-bubble{display:none}
 .dance-art:has(img[src*='winter-bowl/cover.svg']){background:#633d44}.dance-art img[src*='winter-bowl/cover.svg']{animation:none;transform:none;object-fit:contain}.dance-art:has(img[src*='winter-bowl/cover.svg']) .dance-bubble{display:none}
 .dance-art:has(img[src*='mosaic-garden/cover.svg']){background:#2d5a5a}.dance-art img[src*='mosaic-garden/cover.svg']{animation:none;transform:none;object-fit:contain}.dance-art:has(img[src*='mosaic-garden/cover.svg']) .dance-bubble{display:none}
+
+/* Static Christmas feature artwork */
+#latest-feature:has(img[src*="2026-12-24-gift-route"]) .dance-art img{animation:none;transform:none;object-fit:contain;width:100%;height:100%}#latest-feature:has(img[src*="2026-12-24-gift-route"]) .dance-bubble{display:none}
