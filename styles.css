@@ -23,3 +23,6 @@
 
 /* Static stage lighting feature artwork */
 #latest-feature:has(img[src*="2026-12-26-light-show"]) .dance-art img{animation:none;transform:none;object-fit:contain;width:100%;height:100%}#latest-feature:has(img[src*="2026-12-26-light-show"]) .dance-bubble{display:none}
+
+/* Static knight puzzle feature artwork */
+#latest-feature:has(img[src*="2026-12-27-knight-star"]) .dance-art img{animation:none;transform:none;object-fit:contain;width:100%;height:100%}#latest-feature:has(img[src*="2026-12-27-knight-star"]) .dance-bubble{display:none}
