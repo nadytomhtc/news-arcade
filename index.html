@@ -5,15 +5,16 @@
 <meta name="description" content="把時事變成一場小遊戲。時事遊樂場，由湘騰製作的免費網頁遊戲，打開就玩。">
 <meta name="theme-color" content="#171c2e">
 <title>時事遊樂場｜新聞很吵，來玩一場。</title>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=20261230">
 </head>
 <body>
-<header class="nav wrap"><a class="brand" href="./">時事<span>遊樂場</span><small>NEWS ARCADE</small></a><nav aria-label="主要導覽"><a href="#games">遊戲大廳</a><a href="#about">關於這裡</a></nav></header>
+<header class="nav wrap"><a class="brand" href="./">時事<span>遊樂場</span><small>NEWS ARCADE</small></a><nav aria-label="主要導覽"><a href="#today">今日時事</a><a href="#games">遊戲大廳</a><a href="#about">關於這裡</a></nav></header>
 <main>
-<section class="hero wrap"><div class="intro"><p class="eyebrow">把時事，玩成你的事。</p><h1>新聞很吵，<br>來<span class="accent">玩一場。</span></h1><p class="lead">生活已經夠認真了。<br>把每天的熱門話題，變成一點好玩的。</p><a class="button" id="latest-play" href="games/stage-clear/">開玩《復職慶祝舞》</a><p class="note">免費遊玩 · 不用下載 · 手機、電腦都能玩</p></div>
+<section class="wrap daily" id="today" aria-labelledby="daily-title"><div class="daily-header"><div><p class="eyebrow">TODAY'S EDITION · 每日精選</p><h1 id="daily-title">今日五大時事</h1><p class="daily-lead">看新聞海報，選一則你感興趣的故事，進入遊戲或了解時事。</p></div><div class="edition"><label for="edition-select">新聞日期</label><select id="edition-select" aria-label="選擇新聞日期"></select><span id="daily-time"></span></div></div><div id="daily-grid" class="daily-grid" aria-live="polite"></div><p class="daily-note">每日五類焦點，由可靠報導及可查證公共關注度選出，非社群流量排行。重大衝突與傷亡事件只提供新聞專題。</p></section>
+<section class="hero wrap"><div class="intro"><p class="eyebrow">LATEST GAME · 最新上架</p><h2 class="hero-title">今日主打遊戲<span class="accent">，開玩！</span></h2><p class="lead">把每天的熱門話題，變成一點好玩的。</p><a class="button" id="latest-play" href="games/stage-clear/">開玩《復職慶祝舞》</a><p class="note">免費遊玩 · 不用下載 · 手機、電腦都能玩</p></div>
 <a class="feature" id="latest-feature" href="games/stage-clear/" aria-label="開始玩復職慶祝舞"><div class="feature-top"><span class="pill">最新遊戲</span><span id="latest-duration">20 秒挑戰</span></div><div class="art dance-art"><img src="games/stage-clear/assets/intro.jpg" alt="黑捲髮眼鏡的拆台小隊角色"><div class="dance-bubble">復職啦，扭起來！</div></div><div class="feature-bottom"><p>股價往上衝，屁股左右動。</p><h2>復職慶祝舞！</h2><span>20 秒連打，放出你的慶祝煙火！</span></div></a></section>
-<div class="ticker" aria-hidden="true">不追高　／　先閃再說　／　今天也要快樂下莊　／　不追高　／　先閃再說　／　今天也要快樂下莊</div>
-<section class="wrap games" id="games"><div class="section-heading"><div><p class="eyebrow">挑一款，換個心情</p><h2>遊戲大廳</h2></div><span class="count">3 款遊戲開放中</span></div><div class="grid" id="game-list"><article class="game-card"><div class="card-label"><span>股市日常</span><span>測試版</span></div><h3>閃躲股票！</h3><p>股票從天而降，你只需要做一件事：<br>閃開。撐過 60 秒，守住你的好心情。</p><div class="meta">單人 · 反應挑戰 · 鍵盤／觸控</div><a class="button small" href="games/stock-dodge/">開始遊戲</a></article><article class="coming"><span class="spark" aria-hidden="true">✳</span><h3>下一個話題，正在發酵。</h3><p>新遊戲準備中。<br>下次來，看看生活又有什麼新梗。</p></article></div></section>
+
+<section class="wrap games" id="games"><div class="section-heading"><div><p class="eyebrow">ALL GAMES · 海報式遊戲庫</p><h2>遊戲大廳</h2></div><span class="count">3 款遊戲開放中</span></div><div class="grid" id="game-list"><article class="game-card"><div class="card-label"><span>股市日常</span><span>測試版</span></div><h3>閃躲股票！</h3><p>股票從天而降，你只需要做一件事：<br>閃開。撐過 60 秒，守住你的好心情。</p><div class="meta">單人 · 反應挑戰 · 鍵盤／觸控</div><a class="button small" href="games/stock-dodge/">開始遊戲</a></article><article class="coming"><span class="spark" aria-hidden="true">✳</span><h3>下一個話題，正在發酵。</h3><p>新遊戲準備中。<br>下次來，看看生活又有什麼新梗。</p></article></div></section>
 <section class="wrap about" id="about"><div><p class="eyebrow">一個人的小小遊樂場</p><h2>讓時事，多一點玩心。</h2></div><div><p>我是湘騰，一個喜歡電影、動畫與遊戲的內容設計師。這裡是我把觀察、笑點和創作，做成小遊戲的地方。</p><p>先從《閃躲股票》開始，慢慢累積更多作品。如果玩得開心，歡迎把遊樂場分享給朋友。</p><p class="note">遊戲內容為創作與娛樂，不代表即時行情或投資建議。</p></div></section>
 </main><footer class="wrap footer"><span>時事遊樂場 · NEWS ARCADE</span><span>湘騰製作 ／ 保持玩心</span></footer>
-<script src="games.js"></script><script src="shared/news.js"></script></body></html>
+<script src="games.js?v=20261230"></script><script src="shared/news.js?v=20261230"></script><script src="daily-news.js?v=20261230"></script><script src="daily.js?v=20261230"></script></body></html>
