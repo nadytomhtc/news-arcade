@@ -29,3 +29,6 @@
 
 /* Static budget market feature artwork */
 #latest-feature:has(img[src*="2026-12-28-budget-market"]) .dance-art img{animation:none;transform:none;object-fit:contain;width:100%;height:100%}#latest-feature:has(img[src*="2026-12-28-budget-market"]) .dance-bubble{display:none}
+
+/* Static sport-city feature artwork */
+#latest-feature:has(img[src*="2026-12-29-sport-city"]) .dance-art img{animation:none;transform:none;object-fit:contain;width:100%;height:100%}#latest-feature:has(img[src*="2026-12-29-sport-city"]) .dance-bubble{display:none}
