@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="原創玩具工房：設計草圖、彩色積木與紫色三角耳怪獸玩偶">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#5e3d82"/><stop offset="1" stop-color="#253c72"/></linearGradient>
+ <linearGradient id="toy" x2=".8" y2="1"><stop stop-color="#d2baf8"/><stop offset="1" stop-color="#8a68c9"/></linearGradient>
+ <linearGradient id="table" x2="0" y2="1"><stop stop-color="#fce1b6"/><stop offset="1" stop-color="#db9b79"/></linearGradient>
+ <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2" fill="#f7e2ba" opacity=".15"/></pattern>
+</defs>
+<rect width="1200" height="630" rx="24" fill="url(#bg)"/><rect width="1200" height="630" fill="url(#dots)"/>
+<rect x="35" y="35" width="1130" height="560" rx="30" stroke="#e0bb8b" stroke-opacity=".8" stroke-width="3" fill="none"/>
+<path d="M647 546V257a225 225 0 0 1 450 0v289z" fill="#9d8ec7" opacity=".3"/><circle cx="858" cy="303" r="198" fill="#f9c87c"/>
+<path d="M658 520h437l39 43H611Z" fill="#bc6e6f"/><rect x="610" y="520" width="523" height="34" rx="15" fill="url(#table)"/>
+<!-- Character design sheet, original -->
+<g transform="translate(686 186) rotate(-10)">
+<rect x="0" y="0" width="142" height="212" rx="10" fill="#fff5dd" stroke="#694e78" stroke-width="5"/>
+<path d="M18 27h104M18 41h64M19 172h106M19 186h76" stroke="#b09ab4" stroke-width="6" stroke-linecap="round"/>
+<path d="M39 81l-9-28 30 15q13-6 25 0l30-15-7 29q13 13 13 35 0 32-48 32t-48-32q0-21 14-36Z" fill="#eee0ff" stroke="#735a96" stroke-width="3"/>
+<circle cx="55" cy="111" r="4" fill="#72558b"/><circle cx="90" cy="111" r="4" fill="#72558b"/><path d="M63 127q10 9 20 0" fill="none" stroke="#72558b" stroke-width="3"/>
+</g>
+<!-- fluffy lavender original toy -->
+<g transform="translate(878 323)">
+<ellipse cx="8" cy="187" rx="126" ry="18" fill="#735060" opacity=".35"/>
+<path d="M-76-81l-16-75q-1-10 10-5l62 49M65-90l29-71q6-8 12 2l6 81" fill="#a691e0" stroke="#422f73" stroke-width="8" stroke-linejoin="round"/>
+<path d="M-60-91l-17-48 41 33M80-105l16-32 2 48" fill="#f2b7cd"/>
+<ellipse cx="12" cy="65" rx="81" ry="95" fill="#9274cd" stroke="#44317c" stroke-width="8"/>
+<ellipse cx="-47" cy="141" rx="47" ry="32" fill="#b5a1ea" stroke="#44317c" stroke-width="7"/>
+<ellipse cx="70" cy="141" rx="47" ry="32" fill="#b5a1ea" stroke="#44317c" stroke-width="7"/>
+<path d="M-74 32q-62 2-49 55 19 29 51-1M89 33q65 3 48 55-18 28-48 0" fill="#b7a2ed" stroke="#44317c" stroke-width="7"/>
+<path d="M-119-28q0-81 128-86 128 0 129 86 0 65-129 67-129 0-128-67Z" fill="url(#toy)" stroke="#44317c" stroke-width="8"/>
+<ellipse cx="-42" cy="-33" rx="15" ry="20" fill="#35294e"/><ellipse cx="52" cy="-33" rx="15" ry="20" fill="#35294e"/>
+<circle cx="-37" cy="-39" r="6" fill="#fff"/><circle cx="57" cy="-39" r="6" fill="#fff"/>
+<ellipse cx="-70" cy="-6" rx="19" ry="9" fill="#edabd0"/><ellipse cx="78" cy="-6" rx="19" ry="9" fill="#edabd0"/>
+<path d="M-6-9q15 21 29 0" fill="#6e4077" stroke="#44317c" stroke-width="5" stroke-linecap="round"/>
+<path d="M7 58l11 21 23 3-17 15 5 22-21-12-21 12 5-22-17-15 23-3Z" fill="#ffe29b" stroke="#6e518e" stroke-width="4"/>
+</g>
+<g transform="translate(1040 440)"><rect width="56" height="56" rx="10" fill="#68c9bb" stroke="#375268" stroke-width="4"/><path d="M11 13h32M11 22h32" stroke="#b9f1d3" stroke-width="4" stroke-linecap="round"/><rect x="-46" y="18" width="44" height="40" rx="7" fill="#f4957f" stroke="#7b4a68" stroke-width="4"/></g>
+<g fill="#ffdd99"><path d="M1067 100l8 19 20 7-20 8-8 19-8-19-20-8 20-7Z"/><path d="M660 103l6 14 15 5-15 6-6 14-6-14-15-6 15-5Z"/></g>
+<g font-family="system-ui,sans-serif" font-weight="900"><text x="79" y="130" fill="#f7d9a0" font-size="26" letter-spacing="4">TOY &amp; GAME / 12.30</text><text x="76" y="246" fill="#fff5df" font-size="74">玩具的誕生</text><text x="80" y="338" fill="#f7ca8d" font-size="64">從圖到布偶</text><text x="82" y="404" fill="#e6dafa" font-size="28" font-weight="700">角色設計・今日展演專題</text></g>
+<rect x="82" y="461" width="238" height="60" rx="30" fill="#fff0c9"/><text x="201" y="500" font-size="27" font-weight="900" font-family="system-ui,sans-serif" text-anchor="middle" fill="#503d78">閱讀專題</text>
+</svg>
