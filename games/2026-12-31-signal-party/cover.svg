@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 720 900">
+<defs>
+<linearGradient id="bg" x2=".7" y2="1"><stop stop-color="#103453"/><stop offset=".65" stop-color="#265f79"/><stop offset="1" stop-color="#122e47"/></linearGradient>
+<linearGradient id="face" x2=".8" y2="1"><stop stop-color="#ffde82"/><stop offset="1" stop-color="#ffa931"/></linearGradient>
+<linearGradient id="body" x2="0" y2="1"><stop stop-color="#88f3d6"/><stop offset="1" stop-color="#209598"/></linearGradient>
+<pattern id="windows" width="38" height="33" patternUnits="userSpaceOnUse"><rect x="9" y="8" width="18" height="16" rx="4" fill="#74d4d0" opacity=".6"/></pattern>
+<filter id="shadow"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#0b2138" flood-opacity=".5"/></filter>
+<g id="bolt"><rect x="-26" y="-42" width="52" height="76" rx="10" fill="#ffd267" stroke="#173952" stroke-width="6"/><path d="M-10-50h20v8h-20Z" fill="#ffd267" stroke="#173952" stroke-width="5"/><path d="M2-27l-17 30h16l-6 18L16-9H0Z" fill="#183952"/></g>
+<g id="rays" fill="none" stroke="#80e2ca" stroke-width="7" stroke-linecap="round"><path d="M-20-10q20-20 40 0M-36-24q36-36 72 0M-52-38q52-52 104 0"/><circle r="6" fill="#ffd264" stroke="none"/></g>
+<g id="robot" stroke="#122f47" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-115 145q-25 30-80-22M113 145q32 23 76-50" fill="none" stroke="#65daca" stroke-width="36"/>
+<circle cx="-196" cy="119" r="25" fill="#ffe1a0"/><circle cx="191" cy="90" r="25" fill="#ffe1a0"/>
+<path d="M-58 241v47m116-47v47" stroke="#1e8999" stroke-width="39"/>
+<path d="M-81 293h49m64 0h49" stroke="#f4c36a" stroke-width="29"/>
+<path d="M-103 135q103-38 206 0l-16 110q-87 30-174 0Z" fill="url(#body)"/>
+<path d="M-45 156h90v56h-90Z" fill="#203f58"/><path d="M-23 190h13m10 0h12m10 0h8" stroke="#c0fbcd" stroke-width="8"/>
+<path d="M0-152v-49" fill="none"/><circle cy="-209" r="21" fill="#ff957a"/>
+<path d="M-170-70Q-176-151-88-152H88q88 1 82 82v87q-1 76-84 78H-86q-83-2-84-78Z" fill="url(#face)"/>
+<path d="M-160-34q160-46 320 0V18q-2 54-63 54H-97q-61 0-63-54Z" fill="#fff0c3"/>
+<rect x="-193" y="-47" width="25" height="62" rx="12" fill="#69e1c8"/><rect x="168" y="-47" width="25" height="62" rx="12" fill="#69e1c8"/>
+<path d="M-100-7q22-22 44 0m112 0q22-22 44 0M-22 18q22 31 44 0" fill="none" stroke-width="10"/><ellipse cx="-119" cy="23" rx="18" ry="10" fill="#ff987d" stroke="none"/><ellipse cx="119" cy="23" rx="18" ry="10" fill="#ff987d" stroke="none"/>
+<path d="M-109-105h85" stroke="#fff3be" stroke-width="10"/>
+</g>
+</defs>
+<rect width="720" height="900" rx="0" fill="url(#bg)"/>
+<circle cx="590" cy="270" r="260" fill="#6baabb" opacity=".13"/><circle cx="130" cy="410" r="220" fill="#31b9a7" opacity=".13"/>
+<g opacity=".75">
+<path d="M0 750V436h65v314M77 750V350h97v400M193 750V494h90v256M432 750V511h84v239M535 750V390h98v360M648 750V459h72v291Z" fill="#173d58"/>
+<path d="M0 750V436h65v314M77 750V350h97v400M193 750V494h90v256M432 750V511h84v239M535 750V390h98v360M648 750V459h72v291Z" fill="url(#windows)"/>
+<g stroke="#ffe1a0" stroke-width="4" stroke-linecap="round"><path d="M130 332v-39m450 80v-43M30 411v-31m650 63v-26"/></g>
+<use href="#rays" transform="translate(130 293) scale(.56)"/><use href="#rays" transform="translate(580 330) scale(.56)"/>
+</g>
+<g fill="#ffd264"><circle cx="66" cy="237" r="5"/><circle cx="640" cy="244" r="5"/><circle cx="207" cy="283" r="4"/><circle cx="502" cy="300" r="4"/></g>
+<rect x="32" y="32" width="656" height="836" rx="34" fill="none" stroke="#c1eee0" stroke-width="2" opacity=".4"/>
+<rect x="230" y="51" width="260" height="43" rx="21" fill="#ffcd65"/>
+<g font-family="sans-serif" font-weight="900" text-anchor="middle"><text x="360" y="80" fill="#12354e" font-size="24" letter-spacing="3">12/31　熱門話題</text>
+<text x="360" y="169" font-size="74" fill="#fff0ce" stroke="#12354d" stroke-width="3" paint-order="stroke">訊號派對</text><text x="360" y="225" font-size="43" fill="#ffe086" letter-spacing="3">祝福不塞車</text></g>
+<ellipse cx="360" cy="745" rx="256" ry="34" fill="#0c253e" opacity=".75"/>
+<g transform="translate(360 500) scale(.80)" filter="url(#shadow)"><use href="#robot"/></g>
+<g filter="url(#shadow)"><use href="#bolt" transform="translate(118 510) rotate(-15) scale(.84)"/><use href="#bolt" transform="translate(600 470) rotate(15) scale(.93)"/><use href="#bolt" transform="translate(595 660) rotate(-13) scale(.7)"/></g>
+<g font-family="sans-serif" text-anchor="middle"><rect x="90" y="782" width="540" height="62" rx="30" fill="#ffd267"/><text x="360" y="823" font-size="30" font-weight="900" fill="#17384e">三枚電池，送出全城祝福！</text></g>
+</svg>

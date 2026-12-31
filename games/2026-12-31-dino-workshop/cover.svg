@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102f3b"/><stop offset="1" stop-color="#32756a"/></linearGradient><linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a5e5ae"/><stop offset="1" stop-color="#55aa8d"/></linearGradient><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#b0d9c6" opacity=".15" fill="none"/></pattern></defs>
+<rect width="720" height="900" fill="url(#bg)"/><rect x="24" y="24" width="672" height="852" rx="28" fill="url(#g)" stroke="#efc277" stroke-width="2"/><circle cx="360" cy="438" r="270" fill="#b9dcb1"/><circle cx="360" cy="438" r="241" fill="#dceaca" stroke="#78b1a0" stroke-width="2" stroke-dasharray="6 12"/><g fill="#f9bc6f"><path d="M119 315l28 7 8-28 7 28 28-7-22 18 22 18-28-7-7 28-8-28-28 7 22-18z"/><path d="M558 259l15 4 4-15 4 15 15-4-12 10 12 10-15-4-4 15-4-15-15 4 12-10z"/><circle cx="550" cy="550" r="8"/></g><g font-family="Noto Sans CJK TC, sans-serif" text-anchor="middle" font-weight="900"><text x="360" y="76" font-size="22" fill="#f6dba6" letter-spacing="4">玩具遊戲  /  PLAY LAB</text><text x="360" y="154" font-size="67" fill="#fff0c7" stroke="#183641" stroke-width="2" paint-order="stroke">恐龍互動工坊</text></g>
+<ellipse cx="376" cy="624" rx="218" ry="25" fill="#557e72" opacity=".45"/>
+<g stroke="#244953" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+<path d="M437 470q126 91 198-45-17 152-169 114z" fill="#59b490"/>
+<path d="M246 431q30-90 106-89 102 1 141 97l-2 134-28 29h-57l-8-43h-80l-16 43h-58l-19-22z" fill="url(#d)"/>
+<ellipse cx="348" cy="485" rx="73" ry="59" fill="#f9d8a1" stroke="none"/>
+<path d="M361 352l27-42 23 42 25-25 24 34" fill="#faa361"/>
+<path d="M274 458q-56 9-84 69l28 18 74-44m148-52 59 33 25-23" fill="url(#d)"/>
+<path d="M236 597h58m111 0h60" stroke="#244953" stroke-width="11"/>
+<path d="M213 342q-26-126 109-151 127-21 168 81 43 113-55 140l-153 5q-62-5-69-75z" fill="url(#d)"/>
+<path d="M221 312q-54 20-45 63 12 45 68 48l160-9q55-6 51-43-2-34-62-37z" fill="#b2e5b7"/>
+<path d="M216 263q35-94 108-99 99-7 152 67l-23 41-219 14z" fill="#ffac55"/>
+<path d="M249 209q42-37 80-37" stroke="#ffe6ad" stroke-width="15" fill="none"/>
+<rect x="253" y="264" width="186" height="83" rx="36" fill="#284c56"/>
+<rect x="265" y="277" width="162" height="57" rx="27" fill="#e4edc7" stroke="none"/>
+<path d="M283 309q14-24 28 0m51-1q14-24 28 0" stroke="#284c56" stroke-width="9" fill="none"/>
+<path d="M323 380q29 41 57-2" stroke="#284c56" stroke-width="8" fill="#f8b474"/><circle cx="233" cy="371" r="7" fill="#244953"/>
+<path d="M100 621v-85l36-45h100l56 45v85l-32 22H127z" fill="#457b7d"/><path d="M102 535h189l-29 26H124z" fill="#7abcb1"/><ellipse cx="178" cy="510" rx="43" ry="21" fill="#f6a153"/><ellipse cx="178" cy="499" rx="43" ry="21" fill="#ffca67"/><path d="M134 602h115" stroke="#c7e6bd"/><circle cx="137" cy="580" r="9" fill="#ffdc6e"/><circle cx="166" cy="580" r="9" fill="#8dd39c"/></g>
+<g fill="#ffdf83"><path d="M116 468l-22-28 36 12z"/><path d="M101 503l-35-8 35-14z"/><path d="M206 463l22-30-6 36z"/></g>
+<g text-anchor="middle" font-family="Noto Sans CJK TC, sans-serif" font-weight="900"><text x="360" y="727" font-size="87" fill="#ffd48b" stroke="#183641" stroke-width="5" paint-order="stroke">動起來！</text><text x="360" y="783" fill="#e5efd6" font-size="27">按鈕・滑桿・踏板</text><rect x="228" y="810" width="264" height="45" rx="22" fill="#f2ad63"/><text x="360" y="842" font-size="22" fill="#173b46">12/31 互動玩具測試</text></g></svg>
