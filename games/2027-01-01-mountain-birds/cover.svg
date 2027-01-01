@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#174c5b"/><stop offset="1" stop-color="#c4e1c7"/></linearGradient>
+<linearGradient id="forest" x2="0" y2="1"><stop stop-color="#6fa888"/><stop offset="1" stop-color="#24574d"/></linearGradient>
+<linearGradient id="dark"><stop stop-color="#143e42"/><stop offset="1" stop-color="#143e42" stop-opacity=".3"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#sky)"/>
+<circle cx="1025" cy="95" r="62" fill="#f4d998" opacity=".86"/>
+<path d="M0 340L175 177 329 321 432 133 574 331 747 126 898 340 1058 171 1200 296V630H0Z" fill="#86b6ae"/>
+<path d="M194 422L397 216 549 343 775 104 910 310 1051 211 1200 364V630H0Z" fill="#648f83"/>
+<path d="M692 209L775 104 853 223 805 198 777 214 747 190Z" fill="#fbeacb" opacity=".94"/>
+<path d="M0 431L150 372 292 489 510 323 690 437 864 329 1020 428 1200 336V630H0Z" fill="url(#forest)"/>
+<path d="M0 531Q202 478 384 527T714 486Q960 409 1200 515V630H0Z" fill="#285c50"/>
+<path d="M0 0H610L565 630H0Z" fill="url(#dark)" opacity=".94"/>
+<path d="M43 43H584M43 587H584" stroke="#b9d9bb" stroke-width="2" opacity=".5"/>
+<rect x="48" y="62" width="264" height="55" rx="27" fill="#e7c77c"/>
+<text x="180" y="98" fill="#1e483f" font-family="'Noto Sans CJK TC',sans-serif" font-weight="900" font-size="24" text-anchor="middle">01/01・自然科學</text>
+<g font-family="'Noto Sans CJK TC',sans-serif" font-weight="900" fill="#fff3cd">
+<text x="49" y="242" font-size="89">山裡的</text><text x="48" y="353" font-size="89">舊筆記</text>
+<text x="52" y="419" font-size="28" fill="#c3e4ca" font-weight="700">尋找海拔變化的線索</text><text x="52" y="493" font-size="26" fill="#f6d88d" font-weight="700">小小鳥類觀察員</text><text x="52" y="561" font-size="20" fill="#d8e8d2" font-weight="700">NEWS ARCADE · 時事遊樂場</text></g>
+<g transform="translate(613 365) rotate(-10)"><rect x="0" y="5" width="238" height="211" rx="14" fill="#ab7849" stroke="#183e3e" stroke-width="5"/><rect x="9" y="0" width="237" height="198" rx="12" fill="#f5e7ba" stroke="#25473f" stroke-width="5"/><path d="M27 48H219M27 91H219M27 134H219" stroke="#b8bc91" stroke-width="3" stroke-dasharray="6 5"/><path d="M55 138 88 89 128 127 176 58 223 138" fill="#a8c5a0"/><circle cx="123" cy="97" r="16" fill="#cf9558" stroke="#314e41" stroke-width="4"/><g font-family="'Noto Sans CJK TC',sans-serif" font-size="25" font-weight="900" fill="#3b5745"><text x="24" y="35">舊筆記</text><text x="24" y="183" font-size="20">1500 m</text></g></g>
+<g transform="translate(930 358) rotate(8)"><rect width="220" height="222" y="4" rx="14" fill="#588b6e" stroke="#183e3e" stroke-width="5"/><rect width="220" height="209" x="7" rx="12" fill="#edf0ca" stroke="#25473f" stroke-width="5"/><path d="M24 50H206M24 95H206M24 138H206" stroke="#b0bd9d" stroke-width="3" stroke-dasharray="6 5"/><path d="M28 138 70 84 100 119 150 40 207 138" fill="#a4c3a0"/><circle cx="126" cy="65" r="16" fill="#cf9558" stroke="#314e41" stroke-width="4"/><g font-family="'Noto Sans CJK TC',sans-serif" font-size="25" font-weight="900" fill="#3b5745"><text x="24" y="35">新筆記</text><text x="24" y="190" font-size="20">2000 m</text></g></g>
+<g transform="translate(750 95) scale(2.05)" stroke="#254840" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="78" cy="139" rx="46" ry="6" fill="#526b5b" stroke="none" opacity=".3"/><path d="M58 110l-3 21-11 2m49-25 5 22 14 1" fill="none"/><path d="M30 93Q4 72 10 65l44 15" fill="#769687"/><ellipse cx="82" cy="85" rx="53" ry="43" fill="#dfbf73"/><ellipse cx="96" cy="95" rx="27" ry="25" fill="#f3e8bb" stroke="none"/><path d="M103 61l35 15-34 10" fill="#e8aa54"/><path d="M44 77q-2 22 26 29 12-20 0-32z" fill="#a6c1a0"/><path d="M50 47q0-29 34-29 27 0 37 24l-7 12-65 2z" fill="#5a8d78"/><path d="M44 55q47-17 91-1" fill="none" stroke-width="8"/><path d="M73 43q0-11 10-14 12 3 12 13" fill="none" stroke="#e8d39b" stroke-width="4"/><path d="M90 74q8-12 18 0" fill="none"/><ellipse cx="99" cy="86" rx="6" ry="4" fill="#eaa791" stroke="none"/><path d="M67 80L70 101" stroke="#40554c" stroke-width="3"/><g transform="translate(59 98)"><rect x="0" y="0" width="17" height="27" rx="4" fill="#395c58"/><rect x="22" y="0" width="17" height="27" rx="4" fill="#395c58"/><path d="M17 7H22" stroke="#395c58"/><ellipse cx="8" cy="26" rx="9" ry="4" fill="#b6d8d0"/><ellipse cx="31" cy="26" rx="9" ry="4" fill="#b6d8d0"/></g></g>
+<path d="M870 501L923 448" stroke="#f6cf75" stroke-width="10" stroke-linecap="round"/><path d="M894 450L923 448 922 478" fill="none" stroke="#f6cf75" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#f6df9e"><path d="M1107 130l5 16 16 6-16 5-5 17-6-17-16-5 16-6Z"/><path d="M676 266l4 10 10 4-10 4-4 10-4-10-10-4 10-4Z"/></g>
+<rect x="11" y="11" width="1178" height="608" rx="15" fill="none" stroke="#e8d5a0" stroke-opacity=".7" stroke-width="2"/>
+</svg>

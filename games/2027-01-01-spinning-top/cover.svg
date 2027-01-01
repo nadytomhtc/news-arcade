@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 720 900"><defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#2a3031"/><stop offset=".6" stop-color="#643e43"/><stop offset="1" stop-color="#995846"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffdc9f"/><stop offset="1" stop-color="#cc8862"/></linearGradient>
+<linearGradient id="wood" x2="0" y2="1"><stop stop-color="#ec9c67"/><stop offset="1" stop-color="#cc6c4f"/></linearGradient>
+<linearGradient id="fur" x2="0" y2="1"><stop stop-color="#d4966d"/><stop offset="1" stop-color="#a85f50"/></linearGradient>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.7" fill="#ffd2a3" opacity=".21"/></pattern>
+</defs><rect width="720" height="900" fill="url(#bg)"/><rect width="720" height="900" fill="url(#dots)"/><rect x="24" y="24" width="672" height="852" rx="27" fill="none" stroke="#e4b67e" stroke-width="2"/>
+<g font-family="Noto Sans CJK TC, sans-serif" text-anchor="middle" font-weight="900" fill="#fff1c9"><text x="360" y="77" font-size="22" letter-spacing="5">玩具遊戲 / PLAY LAB</text><text x="360" y="155" font-size="70">童玩工坊</text></g><g transform="translate(36 158) scale(1.08)"><circle cx="300" cy="300" r="274" fill="url(#sun)"/><circle cx="300" cy="300" r="253" fill="none" stroke="#fff0bf" stroke-width="2" stroke-dasharray="6 12"/>
+<path d="M49 218Q300 246 552 216v-45Q300 144 49 171Z" fill="#a65c4e" opacity=".28"/>
+<g fill="#fff2cd" opacity=".9"><path d="M70 111l10 21 22 8-22 8-10 21-9-21-22-8 22-8z"/><path d="M506 121l11 27 28 10-28 10-11 27-11-27-28-10 28-10z"/><path d="M565 317l6 16 16 6-16 6-6 16-6-16-16-6 16-6z"/></g>
+<ellipse cx="303" cy="462" rx="234" ry="86" fill="#6a4548" opacity=".27"/>
+<g stroke="#513738" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+<path d="M47 438h510l-29 61H73Z" fill="#8b544c"/><path d="M47 438q42-44 254-44t256 44q-50 39-256 42T47 438Z" fill="#ead09c"/><path d="M101 449q122 17 186 8m-159-37q140-25 353 4" fill="none" stroke="#ba895e" stroke-width="5" opacity=".8"/>
+<g transform="translate(26 35)">
+<path d="M77 294q-61 36-34 132l211-3q40-73-26-129z" fill="#4a988b"/><path d="M106 302l46 20 27-21 28 21 41-15-13 111H88Z" fill="#d5b188"/><path d="M94 171Q14 103 20 202l43 39m156-70q85-71 80 19l-31 52" fill="#98574d"/>
+<path d="M37 175q20-22 53 18m151-2q33-41 44-17" stroke="#ffceaa" stroke-width="16" fill="none"/>
+<path d="M44 216Q35 148 162 143 277 141 280 220l-6 66q-20 55-111 55-95 0-116-60Z" fill="url(#fur)"/>
+<path d="M45 247q43-64 100-19l17 26 19-27q62-45 98 19l-12 40q-20 51-105 53-85-2-107-48Z" fill="#ffe1b1"/>
+<path d="M46 193q113 38 228 0" stroke="#346f68" stroke-width="24"/><path d="M50 186q111 31 220-1" stroke="#a7d1b4" stroke-width="7" fill="none"/>
+<path d="M88 254q18-27 36 0m78 0q18-27 36 0" stroke-width="9" fill="none"/><path d="M150 272h24l-12 13Z" fill="#92584b"/><path d="M137 292q25 37 50 0Z" fill="#ae6259"/><ellipse cx="79" cy="285" rx="17" ry="8" fill="#f3b398" stroke="none"/><ellipse cx="244" cy="285" rx="17" ry="8" fill="#f3b398" stroke="none"/>
+<path d="M75 330q-34-39-56-21 6 40 39 58l30-12m157-25 52-29 15 30-61 37" fill="#bd775c"/><path d="M117 361h78v56h-78Z" fill="#e9cba0" stroke-width="4"/><circle cx="132" cy="348" r="5" fill="#f2cc8c"/><circle cx="181" cy="348" r="5" fill="#f2cc8c"/></g>
+<g transform="translate(12 5)">
+<ellipse cx="420" cy="428" rx="134" ry="38" fill="none" stroke="#fff1c5" stroke-width="5" stroke-dasharray="30 13"/>
+<ellipse cx="420" cy="423" rx="117" ry="28" fill="#9b6957" opacity=".32" stroke="none"/>
+<path d="M328 285h183q-8 85-91 130-80-42-92-130Z" fill="url(#wood)"/><path d="M343 330q77 35 155 0" fill="none" stroke="#fbe1a8" stroke-width="17"/><path d="M361 363q60 22 117 0" fill="none" stroke="#498d83" stroke-width="14"/>
+<ellipse cx="420" cy="285" rx="92" ry="47" fill="#ffd17e"/><ellipse cx="420" cy="285" rx="64" ry="31" fill="none" stroke="#b76850" stroke-width="8"/><ellipse cx="420" cy="285" rx="37" ry="17" fill="#e5a26c"/>
+<path d="M407 285v-86q13-18 26 0v86q-13 11-26 0Z" fill="#e8bd88"/><path d="M416 203v72" stroke="#fff0bd" stroke-width="5"/><path d="M420 414v14" stroke-width="8"/>
+</g>
+</g>
+<g fill="none" stroke="#fff0b8" stroke-width="5" stroke-linecap="round"><path d="M315 390q-35 1-58 13m258 3q35-2 56-21m-262 69q28 17 79 19"/><path d="M545 259q31 13 41 34" stroke-dasharray="9 13"/></g></g>
+<g font-family="Noto Sans CJK TC, sans-serif" text-anchor="middle" font-weight="900"><text x="360" y="736" fill="#ffdfa4" font-size="69">陀螺穩穩轉</text><text x="360" y="790" fill="#ffe9c7" font-size="27">看準平衡區・轉出好時光</text><rect x="236" y="816" width="248" height="43" rx="21" fill="#ffcf87"/><text x="360" y="845" fill="#583a3a" font-size="22">1/1 新年傳統童玩</text></g></svg>

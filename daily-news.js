@@ -1,6 +1,124 @@
 /* One entry per Taipei edition. Preserve previous dates. */
 window.ARCADE_DAILY=[
   {
+    "date": "2027-01-01",
+    "updatedAt": "1/1 上午版 · 五類親子時事",
+    "items": [
+      {
+        "category": "國際觀",
+        "headline": "立陶宛接棒主持歐盟理事會",
+        "teaser": "27 個會員國一起商量事情，換誰來協調會議？",
+        "summary": "發生什麼？2027 年 1 月 1 日，立陶宛接替愛爾蘭，擔任歐盟理事會輪值主席國至 6 月底，7 月將由希臘接棒。\n為什麼重要？輪值主席國負責安排與主持多數理事會會議、協調各國意見，但不是替所有會員國決定事情。合作需要交接與共識。\n想一想：班上輪流主持討論時，哪些事情已經完成、哪些還要一起商量？遊戲是虛構的班級議事練習，不是實際歐盟決策或投票。",
+        "reportedAt": "1/1 輪值任期開始",
+        "sources": [
+          [
+            "歐盟理事會｜輪值主席國的職責",
+            "https://lithuanian-presidency.consilium.europa.eu/en/presidency/presidency-of-the-council-of-the-eu/"
+          ],
+          [
+            "立陶宛政府｜12/31 交接公告",
+            "https://sumin.lrv.lt/en/news/lithuania-to-assume-presidency-of-the-council-of-the-european-union-on-1-january-2027-tWB9/"
+          ],
+          [
+            "Anadolu Agency｜12/31 報導",
+            "https://www.aa.com.tr/en/politics/lithuania-to-prioritize-ukraine-during-eu-council-presidency-backs-membership-by-2030/4177143"
+          ]
+        ],
+        "image": "games/2027-01-01-council-handoff/share.jpg",
+        "imageAlt": "戴圓眼鏡的企鵝主持人與三色工作交接卡，暖金色會議室",
+        "gameUrl": "games/2027-01-01-council-handoff/"
+      },
+      {
+        "category": "生活趣事",
+        "headline": "科博館元旦新片，跟海獺母子探險",
+        "teaser": "小海獺長大要學什麼？牠與海帶森林又有什麼關係？",
+        "summary": "發生什麼？台中科博館公告，1 月 1 日起太空劇場預定放映《海獺－母子大冒險》，記錄加拿大溫哥華島西海岸的海獺媽媽與幼崽學習獨立生活。\n為什麼重要？海獺會吃海膽，海膽會吃海帶。在部分海岸生態系，海獺有助於減少海膽啃食海帶，讓海帶林更有機會生長。不同生態系的情況並不完全一樣。\n想一想：海裡的動物和植物，哪些彼此有關聯？遊戲是原創的簡化食物網，並非電影重現或生態預測。",
+        "reportedAt": "1/1 科博館公告預定首映",
+        "sources": [
+          [
+            "國立自然科學博物館｜元旦新片公告",
+            "https://www.nmns.edu.tw/ch/information/news/News-002815"
+          ],
+          [
+            "中央社｜館慶與新片報導",
+            "https://www.cna.com.tw/news/aloc/202612160232.aspx"
+          ],
+          [
+            "加拿大漁業及海洋部｜海獺與海岸生態",
+            "https://www.pac.dfo-mpo.gc.ca/education/docs/sea-otters-loutres-mer-eng.html"
+          ]
+        ],
+        "image": "games/2027-01-01-otter-kelp/share.jpg",
+        "imageAlt": "原創棕色小海獺漂在藍綠大海，身旁有紫色海膽、海帶和發光的連接線",
+        "gameUrl": "games/2027-01-01-otter-kelp/"
+      },
+      {
+        "category": "自然科學",
+        "headline": "玉山鳥類分布海拔出現長期變化",
+        "teaser": "把今天的調查和三十多年前的研究放在一起，發現什麼？",
+        "summary": "發生什麼？玉山國家公園管理處 12 月 31 日公布長期生態監測成果。與 1992 年的調查比對，34 種鳥的分布海拔顯著上升，6 種顯著下降；有顯著變化的鳥種平均上移約 185 公尺。\n為什麼重要？科學家用不同年份的資料追蹤生態變化，這不是追蹤同一隻鳥搬家，也不能只憑這次比對確定單一原因。植被與環境等因素都值得繼續研究。\n想一想：為什麼比較不同年份時，要注意調查方法、範圍和季節？遊戲中的鳥與高度紀錄均為虛構。",
+        "reportedAt": "12/31 玉管處公布長期研究",
+        "sources": [
+          [
+            "玉山國家公園管理處｜12/31 新聞稿",
+            "https://www.ysnp.gov.tw/Announcement/C001000?ID=f4bd5e87-d918-4f91-bfe6-82b5ed5c98dc&PageType=1"
+          ],
+          [
+            "中央社｜12/31 研究報導",
+            "https://www.cna.com.tw/news/ahel/202612310061.aspx"
+          ]
+        ],
+        "image": "games/2027-01-01-mountain-birds/share.jpg",
+        "imageAlt": "玉山遠景、兩本鳥類觀察筆記和原創拿著望遠鏡的小山雀巡查員",
+        "gameUrl": "games/2027-01-01-mountain-birds/"
+      },
+      {
+        "category": "熱門話題",
+        "headline": "元旦起全面禁止廚餘養豬，惜食更重要",
+        "teaser": "從源頭少浪費，讓每一份餐點更接近真正需要的量。",
+        "summary": "發生什麼？台灣 1 月 1 日起全面禁止以廚餘養豬。行政院 12 月 31 日說明轉型與廚餘處理配套，多家媒體報導這項新制。\n為什麼重要？政策目的包含降低非洲豬瘟風險、守護養豬產業及環境衛生；減少食物浪費也是政府強調的方向。廚餘處理方式由各地主管機關規定。\n想一想：如果在班級辦餐會，如何依大家想吃的份量準備，又能在有需要時加餐？遊戲為虛構廚房，得分不是評價吃多吃少。",
+        "reportedAt": "1/1 民生新制上路・12/31 行政院說明",
+        "sources": [
+          [
+            "行政院｜12/31 新制說明",
+            "https://www.ey.gov.tw/Page/9277F759E41CCD91/2fb9caf2-c0f8-48eb-841c-ee5e8811ee2d"
+          ],
+          [
+            "聯合新聞網｜12/31 配套報導",
+            "https://udn.com/news/story/7314/9973454"
+          ],
+          [
+            "中央社｜12/29 稽查與轉型報導",
+            "https://www.cna.com.tw/news/ahel/202612290130.aspx"
+          ]
+        ],
+        "image": "games/2027-01-01-food-smart/share.jpg",
+        "imageAlt": "原創米栗熊廚師捧著熱騰騰的餐盤，背景是暖橘色小廚房",
+        "gameUrl": "games/2027-01-01-food-smart/"
+      },
+      {
+        "category": "玩具遊戲",
+        "headline": "日本出雲博物館元旦傳統童玩祭",
+        "teaser": "風箏、羽根板、陀螺，沒有電池也能玩出樂趣。",
+        "summary": "發生什麼？日本島根縣立古代出雲歷史博物館公告，1 月 1 日至 3 日預定舉辦新年活動，安排放風箏、拍羽根板與轉陀螺等傳統遊具體驗，戶外活動會視天氣調整。\n為什麼重要？玩具不一定需要螢幕或電池。許多傳統遊戲運用動作、觀察與時機，也讓不同世代一起玩。\n想一想：家人小時候常玩的童玩是什麼？你能發明一個不用電池的新玩法嗎？遊戲中的陀螺、時機和計分是簡化的虛構挑戰。",
+        "reportedAt": "1/1–1/3 主辦公告預定活動",
+        "sources": [
+          [
+            "島根縣立古代出雲歷史博物館｜新年活動",
+            "https://www.izm.ed.jp/cms/event.php?id=2322&mode=yoyakuadd"
+          ],
+          [
+            "na-na 地方媒體｜元旦活動報導",
+            "https://na-na.media/eventweekendsimane1226/"
+          ]
+        ],
+        "image": "games/2027-01-01-spinning-top/share.jpg",
+        "imageAlt": "紅棕色小工匠與色彩鮮明的傳統木陀螺在暖色工坊裡轉動",
+        "gameUrl": "games/2027-01-01-spinning-top/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "updatedAt": "12/31 上午版 · 五類親子時事",
     "items": [
