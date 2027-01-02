@@ -1,6 +1,140 @@
 /* One entry per Taipei edition. Preserve previous dates. */
 window.ARCADE_DAILY=[
   {
+    "date": "2027-01-02",
+    "updatedAt": "1/2 上午版 · 五類親子時事",
+    "items": [
+      {
+        "category": "國際觀",
+        "headline": "台美民用太空合作有了新的立法進展",
+        "teaser": "世界各地的科學家，一起觀察同一片天空。",
+        "summary": "發生什麼？美國總統於 12 月 30 日簽署 NASA 授權法案，白宮 12 月 31 日公布；台灣外交部於 1 月 1 日回應。法案要求相關機關協調，尋求擴大與台灣的民用太空研究合作，包含大氣研究、衛星計畫與科學教育。\n為什麼重要？不同地方的科學家可以分享觀測資料與知識，讓研究更完整。這是新的立法進展，不代表新衛星或新合作計畫已經完成。\n想一想：如果兩個觀察小隊各有一部分天氣資料，怎樣交換才不會把不同時間的紀錄混在一起？遊戲為虛構的資料拼圖，不是實際衛星操作或氣象預報。",
+        "reportedAt": "1/1 外交部回應・12/31 白宮公告",
+        "sources": [
+          [
+            "台灣外交部｜1/1 新聞稿",
+            "https://www.mofa.gov.tw/News_Content.aspx?n=95&s=123717&sms=73"
+          ],
+          [
+            "白宮｜12/31 簽署法案公告",
+            "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
+          ],
+          [
+            "中央社（經濟日報）｜1/1 報導",
+            "https://money.udn.com/money/story/7307/9975083"
+          ]
+        ],
+        "image": "games/2027-01-02-sky-partners/share.jpg",
+        "imageAlt": "戴藍色圍巾的小狐狸研究員、雲朵與天氣觀察卡",
+        "gameUrl": "games/2027-01-02-sky-partners/"
+      },
+      {
+        "category": "生活趣事",
+        "headline": "阿里山林鐵新列車，預定今天增加下山班次",
+        "teaser": "一列穿越平原、山村和高山森林的小火車，怎麼走上山？",
+        "summary": "發生什麼？阿里山林業鐵路公告新列車「森里號」自 1 月 1 日投入營運，配合元旦觀日疏運，首班從阿里山開往嘉義的森里號定期列車預定於 1 月 2 日開行。\n為什麼重要？山區鐵路穿過高低不同的地形，新列車增加旅運選擇，設有乘客資訊顯示等設備。英文名稱 Evi 取自鄒語「樹林」之意。\n想一想：直線往山上可能很陡，如果改走較緩的路線會怎樣？遊戲中的山、列車與路線皆為虛構的地形觀察示意，非真實行車或旅程規劃。",
+        "reportedAt": "1/2 林鐵公告預定下山新班次",
+        "sources": [
+          [
+            "林業保育署｜新列車及時刻表公告",
+            "https://www.forest.gov.tw/0004546/0079807"
+          ],
+          [
+            "阿里山林鐵及文資處｜列車名稱與設計",
+            "https://afrch.forest.gov.tw/AllNews/0079833"
+          ],
+          [
+            "中央社｜新列車營運報導",
+            "https://www.cna.com.tw/news/aloc/202611300156.aspx"
+          ],
+          [
+            "CNMA新聞聯合網｜12/16 下山班次日期",
+            "https://www.cnma.org.tw/page/news/show.aspx?lang=TW&num=56585"
+          ]
+        ],
+        "image": "games/2027-01-02-forest-rail/share.jpg",
+        "imageAlt": "森林小山羊列車長探頭招手，金色玩具小列車穿過青綠山丘與木橋",
+        "gameUrl": "games/2027-01-02-forest-rail/"
+      },
+      {
+        "category": "自然科學",
+        "headline": "元旦礦物展，從礦石與化石觀察地球",
+        "teaser": "螺旋、分節、晶體，藏著什麼自然線索？",
+        "summary": "發生什麼？第 24 屆台灣國際礦物展預定於 1 月 1 日至 3 日在台北花博舉行，1 月 2 日安排礦物小導覽，展覽也有菊石、三葉蟲等化石。\n為什麼重要？礦物有不同晶形；化石保存了古老生物的遺骸或活動痕跡，提供認識過去生命的線索。科學家需仔細觀察多項特徵，不能單靠顏色辨認。\n想一想：兩件標本的形狀和紋路都不同，你會先記錄哪些特徵？遊戲是虛構的觀察圖卡，並非真正化石清修或鑑定教學。",
+        "reportedAt": "1/1–1/3 展期・1/2 預定小導覽",
+        "sources": [
+          [
+            "主辦單位｜展期與自然標本內容",
+            "https://www.fga-dga-gem.com/index.php?article_id=309&route=newsblog/article"
+          ],
+          [
+            "花博公園｜展覽介紹",
+            "https://www.expopark.taipei/News_Content.aspx?n=91&s=4641"
+          ],
+          [
+            "Funliday 編輯部｜元旦展覽報導",
+            "https://www.funliday.com/posts/2027-exhibition/"
+          ]
+        ],
+        "image": "games/2027-01-02-fossil-brush/share.jpg",
+        "imageAlt": "原創小恐龍化石觀察員拿著放大鏡，在金棕色岩石中發現螺旋形與分節化石",
+        "gameUrl": "games/2027-01-02-fossil-brush/"
+      },
+      {
+        "category": "熱門話題",
+        "headline": "連假冷氣團增強，今天和明晨仍有低溫",
+        "teaser": "讀懂預報，再替出門的小背包挑合適的物品。",
+        "summary": "發生什麼？中央氣象署 1 月 1 日將這波冷空氣修正為強烈大陸冷氣團，預報 1 月 2 日至 3 日清晨部分地區低溫可能低於攝氏 10 度；1 月 2 日多家媒體持續報導。\n為什麼重要？不同地方、時間和天氣的感受不一定相同。氣象預報會隨新觀測調整，大家可依所在地最新預報準備衣物。\n想一想：清晨冷、午後較暖，又可能下雨，怎麼準備才能隨天氣改變？遊戲天氣和道具都是虛構，實際出門請和大人一起看最新預報。",
+        "reportedAt": "1/1 17:23 氣象署說明・1/2 冷氣團影響",
+        "sources": [
+          [
+            "中央氣象署｜即時低溫特報（持續更新）",
+            "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html"
+          ],
+          [
+            "國家災害防救科技中心｜12/31 氣象署示警紀錄",
+            "https://alerts.ncdr.nat.gov.tw/web/alerts/detail?InfoNum=1&id=CWA-Weather_cold-surge_202612311647001"
+          ],
+          [
+            "中央社｜1/1 冷氣團升級與預報",
+            "https://www.cna.com.tw/news/ahel/202701010176.aspx"
+          ],
+          [
+            "經濟日報｜1/2 低溫報導",
+            "https://money.udn.com/money/story/5648/9975726"
+          ]
+        ],
+        "image": "games/2027-01-02-warm-pack/share.jpg",
+        "imageAlt": "原創小栗狐背著暖橘色背包，在冬日藍色山景中準備出門",
+        "gameUrl": "games/2027-01-02-warm-pack/"
+      },
+      {
+        "category": "玩具遊戲",
+        "headline": "紐約學生棋賽預定當地今天開局",
+        "teaser": "從幼兒園到高中，棋手一起練習觀察和思考。",
+        "summary": "發生什麼？第二屆紐約都會區學生西洋棋錦標賽預定於當地 1 月 2 日至 3 日在時代廣場附近舉行，依學習階段安排不同組別。台北上午時，當地活動仍未到開賽時間。\n為什麼重要？下棋需要留意棋子的種類、位置與彼此關係，也能在對局後回頭觀察和學習。參與棋賽不只是追求勝負。\n想一想：如果請你復原剛看過的棋盤，你會先記住棋子的形狀、方向還是位置？遊戲使用原創小棋盤與虛構排列，不是正式棋譜或實際賽事。",
+        "reportedAt": "1/2–1/3 紐約當地預定賽程",
+        "sources": [
+          [
+            "Official Chess｜主辦賽事公告",
+            "https://officialchess.org/event/jan2027metros/"
+          ],
+          [
+            "美國西洋棋協會｜學生棋賽資訊",
+            "https://new.uschess.org/2027-new-york-metro-area-scholastic-chess-championships"
+          ],
+          [
+            "Chess Beacon｜獨立棋賽行程資料",
+            "https://www.chessbeacon.com/events/2027-2027-new-york-metro-area-scholastic-chess-championships"
+          ]
+        ],
+        "image": "games/2027-01-02-chess-memory/share.jpg",
+        "imageAlt": "戴棋社領巾的橘紅小狐狸與薄荷金色棋盤和棋子",
+        "gameUrl": "games/2027-01-02-chess-memory/"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "updatedAt": "1/1 上午版 · 五類親子時事",
     "items": [

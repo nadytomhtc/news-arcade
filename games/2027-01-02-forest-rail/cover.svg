@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<title>山林小列車・高低探險</title><defs><linearGradient id="sky" x1="0" x2="0.65" y2="1"><stop stop-color="#377573"/><stop offset=".7" stop-color="#e8c785"/><stop offset="1" stop-color="#eccda0"/></linearGradient><linearGradient id="shade"><stop stop-color="#183b40"/><stop offset="1" stop-color="#274b49"/></linearGradient><linearGradient id="hills" x2="0" y2="1"><stop stop-color="#8fbb91"/><stop offset="1" stop-color="#345f55"/></linearGradient><linearGradient id="train" x2="0" y2="1"><stop stop-color="#f7d17f"/><stop offset="1" stop-color="#cf994e"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#sky)"/><circle cx="980" cy="123" r="70" fill="#ffedb1" opacity=".9"/>
+<path d="M370 331L528 183 661 309 789 110 946 314 1050 186 1200 315V630H370Z" fill="#8fb3a3"/>
+<path d="M630 346L793 126 922 313 1035 236 1200 390V630H630Z" fill="#638f7b"/>
+<path d="M762 167l31-41 39 56-29-12-16 12Z" fill="#e9f0cf" opacity=".9"/>
+<path d="M489 393Q628 260 776 381T988 345 1200 423V630H489Z" fill="url(#hills)"/>
+<path d="M522 491Q717 420 874 484T1200 462V630H520Z" fill="#355f53"/>
+<g fill="#d5c491" opacity=".6"><circle cx="627" cy="98" r="3"/><circle cx="692" cy="190" r="5"/><circle cx="1113" cy="74" r="4"/><circle cx="1089" cy="282" r="3"/></g>
+<g fill="#31554d" opacity=".9"><path d="M685 417l-26-44h12l-31-52-31 52h13l-27 44h37v26h18v-26Z"/><path d="M1160 378l-20-35h10l-25-42-26 42h11l-21 35h29v21h13v-21Z"/><path d="M773 491l-25-39h10l-26-43-29 43h13l-25 39h32v30h16v-30Z"/></g>
+<path d="M565 514Q865 411 1200 489V564Q841 480 565 577Z" fill="#705c43"/><path d="M565 518Q864 422 1200 493" fill="none" stroke="#e6bb78" stroke-width="9"/><path d="M565 542Q864 450 1200 519" fill="none" stroke="#e2b77a" stroke-width="8"/>
+<g stroke="#604c3c" stroke-width="7" stroke-linecap="round"><path d="M596 513l12 37m44-50 10 35m47-48 8 35m51-45 7 36m49-43 5 38m51-39 4 38m52-35-1 38m55-33-2 38m51-28-4 38m54-24-7 37"/></g>
+<g transform="translate(730 225) rotate(-5 185 220)" stroke="#334d43" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="211" cy="261" rx="177" ry="13" fill="#263b35" opacity=".34" stroke="none"/>
+<rect x="0" y="130" width="144" height="99" rx="20" fill="#a7d6b6" stroke-width="7"/><path d="M0 130Q2 115 19 115H126Q143 116 144 130" fill="#435e56" stroke-width="7"/><rect x="18" y="145" width="51" height="42" rx="11" fill="#eae9ca" stroke-width="5"/><rect x="80" y="145" width="45" height="42" rx="11" fill="#eae9ca" stroke-width="5"/><rect x="133" y="207" width="36" height="13" rx="6" fill="#915b38" stroke-width="5"/>
+<rect x="158" y="67" width="156" height="159" rx="23" fill="url(#train)" stroke-width="7"/><path d="M146 75Q148 51 167 51H307Q326 53 328 75" fill="#467166" stroke-width="7"/><rect x="176" y="87" width="110" height="95" rx="18" fill="#28505a" stroke-width="6"/><rect x="301" y="136" width="95" height="92" rx="20" fill="url(#train)" stroke-width="7"/><path d="M311 133v-36h30v36" fill="#bd7345" stroke-width="6"/><path d="M306 97h40" stroke="#38574b" stroke-width="10"/><rect x="381" y="155" width="22" height="37" rx="9" fill="#fdf5bb" stroke-width="5"/><path d="M395 222l25 22h-53l-25-22" fill="#ac744a" stroke-width="6"/>
+<g fill="#38574e" stroke="#e4ca91" stroke-width="4"><circle cx="39" cy="235" r="24"/><circle cx="108" cy="235" r="24"/><circle cx="208" cy="235" r="28"/><circle cx="284" cy="235" r="28"/><circle cx="361" cy="235" r="25"/></g>
+<g transform="translate(178 83) scale(.71)" stroke-width="5"><path d="M32 73Q-3 39 17 62L39 82M103 73q37-35 22-8l-19 22" fill="#ba9a78"/><path d="M43 47Q28 17 43 10q10 1 17 31m34 6q15-29 1-36-10 1-16 29" fill="#c39a66"/><ellipse cx="70" cy="83" rx="44" ry="40" fill="#fbebc9"/><ellipse cx="70" cy="102" rx="22" ry="17" fill="#edd6ab" stroke="none"/><path d="M28 64Q34 32 72 32Q107 33 113 61L108 68H29Z" fill="#4e8774"/><path d="M25 64q47-14 91 0" stroke="#315d51" stroke-width="10" fill="none"/><rect x="58" y="41" width="23" height="13" rx="4" fill="#f9d389" stroke-width="3"/><path d="M46 85q7-10 15 0m22 0q7-10 15 0" fill="none"/><path d="M65 103l5 3 5-3m-5 3q-1 7-8 4m8-4q2 7 9 4" fill="none" stroke-width="3"/><ellipse cx="42" cy="98" rx="6" ry="4" fill="#e8a58c" stroke="none"/><ellipse cx="98" cy="98" rx="6" ry="4" fill="#e8a58c" stroke="none"/><path d="M101 118q26-10 25-42" fill="none" stroke="#fbebc9" stroke-width="12"/></g></g>
+<path d="M0 0H598L640 85 560 630H0Z" fill="url(#shade)" opacity=".97"/>
+<path d="M50 47H535M50 581H512" stroke="#bdcaa7" stroke-opacity=".55" stroke-width="2"/>
+<g font-family="'Noto Sans CJK TC','Noto Sans CJK SC',sans-serif">
+<rect x="54" y="66" width="266" height="51" rx="26" fill="#f1cf83"/><text x="187" y="99" font-weight="900" font-size="24" text-anchor="middle" fill="#214741">01/02・生活趣事</text>
+<text x="53" y="222" font-weight="900" font-size="74" fill="#fff1ce">山林小列車</text>
+<text x="55" y="306" font-weight="900" font-size="69" fill="#fff1ce">高低探險</text>
+<path d="M54 341H470" stroke="#e4c681" stroke-width="3"/>
+<text x="55" y="396" font-weight="750" font-size="29" fill="#d7e8bc">哪條路最平緩？</text>
+<text x="55" y="440" font-size="26" fill="#d7e8bc">幫小羊列車一路順順走！</text>
+<rect x="55" y="483" width="300" height="55" rx="16" fill="#f4c87d"/><text x="205" y="521" font-size="24" font-weight="900" fill="#274c42" text-anchor="middle">▶ 40秒路線挑戰</text>
+<text x="55" y="561" font-size="17" font-weight="700" fill="#eddfb7">時事遊樂場 / NEWS ARCADE</text>
+</g><rect x="12" y="12" width="1176" height="606" rx="24" fill="none" stroke="#ead79e" stroke-opacity=".5" stroke-width="2"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="化石觀察室・找出古老線索">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#183d3c"/><stop offset=".55" stop-color="#496b54"/><stop offset="1" stop-color="#ad7c47"/></linearGradient><radialGradient id="glow"><stop stop-color="#f4dfac"/><stop offset="1" stop-color="#cead72"/></radialGradient><pattern id="dots" width="27" height="27" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#f4d699" opacity=".33"/></pattern></defs>
+<rect width="1200" height="630" fill="url(#bg)"/><path d="M0 470Q190 408 365 494T760 450 1200 390V630H0Z" fill="#5c4f36"/><path d="M0 535Q230 485 445 568T968 502 1200 480V630H0Z" fill="#253c36"/><rect width="1200" height="630" fill="url(#dots)"/><rect x="24" y="24" width="1152" height="582" rx="25" fill="none" stroke="#e3c78e" stroke-opacity=".7" stroke-width="2"/>
+<circle cx="906" cy="303" r="239" fill="url(#glow)"/><circle cx="906" cy="303" r="244" fill="none" stroke="#f0cf8c" stroke-width="2" stroke-dasharray="3 11"/>
+<g stroke="#744f32" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" transform="translate(716 375)">
+<path d="M-75 1Q-44 -65 21 -55Q75 -65 99 -11L86 76 13 96-76 55Z" fill="#bf9b66"/><circle cx="8" cy="18" r="60" fill="#f1dcaf"/><circle cx="8" cy="18" r="44" fill="none" stroke="#ac8154" stroke-width="4"/>
+<path d="M67 19C64 -21 14 -42 -18 -12C-47 13 -25 59 11 57C42 56 58 24 44 5C28 -18 5 -12 0 7C-3 20 9 31 20 23C30 16 22 7 17 8" fill="none" stroke="#78573a" stroke-width="7"/>
+<path d="M8 -39C11 -32 22 -21 20 -10M51 -20l-9 13m-73 -8 13 10m-19 43 15-2m30 39 2-16m48 1-12-9" fill="none" stroke="#aa815a" stroke-width="4"/></g>
+<g stroke="#523d30" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" transform="translate(1009 401) rotate(-13)">
+<path d="M-118 -43Q-82 -85 -31 -69Q57 -80 107 -18L82 81 -11 106 -103 65Z" fill="#9a724e"/><path d="M-76 -37Q-33 -67 13 -45Q70 -33 90 4Q65 47 5 61Q-36 54 -78 36Q-101 0 -76 -37Z" fill="#dbc8a1"/><path d="M-80 -34Q-22 -49 -13 1Q-25 49 -79 35Q-97 0 -80 -34Z" fill="#b5a27e"/><path d="M-15 -46Q-3 0 -15 49M3 -43Q17 2 5 54M22 -39Q38 4 23 50M41 -32Q56 4 41 43M59 -19Q72 4 58 29M-15 0H86" fill="none" stroke-width="5"/><ellipse cx="-52" cy="-18" rx="7" ry="5" fill="#6c573c"/><ellipse cx="-52" cy="18" rx="7" ry="5" fill="#6c573c"/></g>
+<g transform="translate(749 80) scale(2.6)" stroke="#493d30" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M33 103Q2 118 15 127Q43 133 58 112" fill="#79afa4"/><path d="M50 93Q29 116 42 134L109 134Q124 114 99 91Z" fill="#7db9a5"/><path d="M38 84Q22 42 56 28Q92 8 122 40Q148 72 109 92Q73 110 38 84" fill="#91c4ab"/><path d="M47 33L52 9 69 25M74 20L88 4 98 25" fill="#edc57e"/><path d="M25 46L34 35 64 28 107 29 127 43 122 54 27 54Z" fill="#d5aa65"/><path d="M37 42Q47 5 79 7Q108 9 118 43" fill="#eac17a"/><path d="M32 43H126" fill="none"/><path d="M91 68Q126 65 130 82Q123 99 97 97" fill="#d3e4bc"/><path d="M57 72q7-12 14 0m30 0q7-12 14 0M86 93q12 15 25 0" fill="none"/><ellipse cx="52" cy="84" rx="7" ry="5" fill="#eab49a" stroke="none"/><path d="M110 119l17-20" stroke-width="8"/><circle cx="132" cy="92" r="13" fill="#dbe7ce"/><path d="M127 88l7-5" stroke="#fff8d9" stroke-width="3"/></g>
+<g fill="#fff5d3"><path d="M668 196l8 21 21 8-21 7-8 22-8-22-21-7 21-8z"/><path d="M1127 109l6 16 16 6-16 6-6 16-6-16-16-6 16-6z"/></g>
+<g font-family="Noto Sans CJK TC, sans-serif" font-weight="800">
+<rect x="66" y="72" width="285" height="49" rx="24" fill="#f4d596"/><text x="88" y="105" font-size="23" fill="#33473b">01.02　自然科學</text>
+<text x="62" y="221" font-size="82" fill="#fff0c7" stroke="#24463f" stroke-width="1.5">化石觀察室</text><text x="65" y="299" font-size="49" fill="#f6d48e">找出古老線索</text>
+<path d="M68 326H566" stroke="#d9ba75" stroke-width="2" opacity=".8"/>
+<text x="69" y="378" font-size="28" fill="#f5e2b2" font-weight="600">刷開沙塵　觀察紋路　讀懂紀錄</text><rect x="68" y="425" width="455" height="58" rx="29" fill="#d7b36f"/><text x="93" y="464" fill="#28443b" font-size="27">5 份線索｜40秒・不限時</text>
+<text x="69" y="553" font-size="24" font-weight="500" fill="#e9d6ac">時事遊樂場　NEWS ARCADE</text>
+</g>
+</svg>
